@@ -3,9 +3,11 @@ def printFile(path):
     print('\n'+path+': ')
     f = open(path, 'r', encoding='utf-8')
     line = f.readline()
+    i = 0
     while line:
-        print(' '+line.strip())
+        print(' '+str(i)+'.'+line.strip())
         line = f.readline()
+        i +=1
     f.close()
 
 if __name__ == "__main__":
